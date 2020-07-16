@@ -55,7 +55,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 coverage
 build
@@ -66,3 +65,4 @@ stats.json
 # Cruft
 .DS_Store
 npm-debug.log
+config.bat
